@@ -1,0 +1,6 @@
+{
+  "Section": "edge-local-transport",
+  "DryRun": true,
+  "Description": "Standalone / local Edge transport",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

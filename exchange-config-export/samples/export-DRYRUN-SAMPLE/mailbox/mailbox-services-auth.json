@@ -1,0 +1,6 @@
+{
+  "Section": "mailbox-services-auth",
+  "DryRun": true,
+  "Description": "Client access / authentication settings",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

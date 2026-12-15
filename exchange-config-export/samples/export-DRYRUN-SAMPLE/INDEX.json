@@ -1,0 +1,16 @@
+{
+  "ExportRoot": "export-DRYRUN-SAMPLE",
+  "Manifest": "meta/manifest.json",
+  "Categories": {
+    "org": "org",
+    "mailbox": "mailbox",
+    "edge": "edge",
+    "meta": "meta"
+  },
+  "Summary": {
+    "Total": 19,
+    "Ok": 0,
+    "Error": 0,
+    "DryRun": 19
+  }
+}

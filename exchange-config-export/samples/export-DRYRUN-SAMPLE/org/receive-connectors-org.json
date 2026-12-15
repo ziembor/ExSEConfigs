@@ -1,0 +1,6 @@
+{
+  "Section": "receive-connectors-org",
+  "DryRun": true,
+  "Description": "Receive Connectors (all visible)",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

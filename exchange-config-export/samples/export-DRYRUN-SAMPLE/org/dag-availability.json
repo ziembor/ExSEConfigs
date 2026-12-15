@@ -1,0 +1,6 @@
+{
+  "Section": "dag-availability",
+  "DryRun": true,
+  "Description": "DAG / Database Availability",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

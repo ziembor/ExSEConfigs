@@ -1,0 +1,6 @@
+{
+  "Section": "federation-hybrid-auth",
+  "DryRun": true,
+  "Description": "Federation / Hybrid / Auth (best-effort)",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

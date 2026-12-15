@@ -1,0 +1,6 @@
+{
+  "Section": "mailbox-databases",
+  "DryRun": true,
+  "Description": "Mailbox databases and copies",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

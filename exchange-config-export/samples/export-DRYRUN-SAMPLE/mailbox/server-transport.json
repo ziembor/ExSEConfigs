@@ -1,0 +1,6 @@
+{
+  "Section": "server-transport",
+  "DryRun": true,
+  "Description": "Server transport settings",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

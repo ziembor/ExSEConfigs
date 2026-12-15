@@ -1,0 +1,38 @@
+{
+  "SchemaVersion": "1.0.0",
+  "Tool": "Export-ExchangeConfig.ps1",
+  "CollectedAtUtc": "2026-03-15T00:00:00.0000000Z",
+  "FinishedAtUtc": "2026-03-15T00:00:01.0000000Z",
+  "ExportRoot": "export-DRYRUN-SAMPLE",
+  "Formats": ["Json"],
+  "ComputerNameFilter": null,
+  "IsDryRun": true,
+  "SecretsPolicy": "Credentials, SecureString, private keys and password-like properties are redacted. Certificate thumbprints are retained.",
+  "Summary": {
+    "Total": 19,
+    "Ok": 0,
+    "Error": 0,
+    "DryRun": 19
+  },
+  "Sections": [
+    { "Id": "organization-config", "Category": "org", "Status": "dry-run" },
+    { "Id": "accepted-domains", "Category": "org", "Status": "dry-run" },
+    { "Id": "email-address-policies", "Category": "org", "Status": "dry-run" },
+    { "Id": "remote-domains", "Category": "org", "Status": "dry-run" },
+    { "Id": "transport-config", "Category": "org", "Status": "dry-run" },
+    { "Id": "send-connectors", "Category": "org", "Status": "dry-run" },
+    { "Id": "receive-connectors-org", "Category": "org", "Status": "dry-run" },
+    { "Id": "address-lists", "Category": "org", "Status": "dry-run" },
+    { "Id": "federation-hybrid-auth", "Category": "org", "Status": "dry-run" },
+    { "Id": "certificates", "Category": "org", "Status": "dry-run" },
+    { "Id": "retention-journaling-filtering", "Category": "org", "Status": "dry-run" },
+    { "Id": "dag-availability", "Category": "org", "Status": "dry-run" },
+    { "Id": "exchange-servers", "Category": "mailbox", "Status": "dry-run" },
+    { "Id": "mailbox-databases", "Category": "mailbox", "Status": "dry-run" },
+    { "Id": "virtual-directories", "Category": "mailbox", "Status": "dry-run" },
+    { "Id": "server-transport", "Category": "mailbox", "Status": "dry-run" },
+    { "Id": "mailbox-services-auth", "Category": "mailbox", "Status": "dry-run" },
+    { "Id": "edge-subscriptions", "Category": "edge", "Status": "dry-run" },
+    { "Id": "edge-local-transport", "Category": "edge", "Status": "dry-run" }
+  ]
+}

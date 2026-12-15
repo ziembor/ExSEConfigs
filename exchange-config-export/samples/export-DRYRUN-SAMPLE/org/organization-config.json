@@ -1,0 +1,6 @@
+{
+  "Section": "organization-config",
+  "DryRun": true,
+  "Description": "Organization configuration (Get-OrganizationConfig)",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

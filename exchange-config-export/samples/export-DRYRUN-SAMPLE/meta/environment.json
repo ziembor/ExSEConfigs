@@ -1,0 +1,13 @@
+{
+  "CollectedAtUtc": "2026-03-15T00:00:00.0000000Z",
+  "MachineName": "SAMPLE-HOST",
+  "UserName": "dry-run",
+  "PowerShellVersion": "5.1",
+  "IsDryRun": true,
+  "ExchangeVersion": null,
+  "ExchangeSnapins": [],
+  "ExchangeModule": null,
+  "Notes": [
+    "Sample schema only — not collected from a live Exchange Server"
+  ]
+}

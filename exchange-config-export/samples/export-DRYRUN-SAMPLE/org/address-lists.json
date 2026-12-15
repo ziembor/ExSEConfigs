@@ -1,0 +1,6 @@
+{
+  "Section": "address-lists",
+  "DryRun": true,
+  "Description": "Address Lists / GAL (high-level)",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

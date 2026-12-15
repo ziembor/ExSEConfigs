@@ -1,0 +1,6 @@
+{
+  "Section": "transport-config",
+  "DryRun": true,
+  "Description": "Transport Config (org)",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

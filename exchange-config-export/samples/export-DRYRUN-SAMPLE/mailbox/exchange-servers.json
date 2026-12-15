@@ -1,0 +1,6 @@
+{
+  "Section": "exchange-servers",
+  "DryRun": true,
+  "Description": "Exchange servers / Mailbox role inventory",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

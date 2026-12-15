@@ -1,0 +1,6 @@
+{
+  "Section": "certificates",
+  "DryRun": true,
+  "Description": "Exchange certificates inventory",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

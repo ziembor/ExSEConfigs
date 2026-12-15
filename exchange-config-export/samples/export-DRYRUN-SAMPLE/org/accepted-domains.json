@@ -1,0 +1,6 @@
+{
+  "Section": "accepted-domains",
+  "DryRun": true,
+  "Description": "Accepted Domains",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

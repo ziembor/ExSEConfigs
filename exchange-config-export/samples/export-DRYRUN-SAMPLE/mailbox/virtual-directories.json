@@ -1,0 +1,6 @@
+{
+  "Section": "virtual-directories",
+  "DryRun": true,
+  "Description": "OWA/ECP/ActiveSync/OAB/EWS virtual directories",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

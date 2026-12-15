@@ -1,0 +1,6 @@
+{
+  "Section": "remote-domains",
+  "DryRun": true,
+  "Description": "Remote Domains",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

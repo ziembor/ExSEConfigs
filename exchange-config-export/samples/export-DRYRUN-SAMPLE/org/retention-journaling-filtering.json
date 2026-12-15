@@ -1,0 +1,6 @@
+{
+  "Section": "retention-journaling-filtering",
+  "DryRun": true,
+  "Description": "Retention, journaling, malware/content filtering",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

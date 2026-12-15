@@ -1,0 +1,6 @@
+{
+  "Section": "send-connectors",
+  "DryRun": true,
+  "Description": "Send Connectors (org-wide)",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}

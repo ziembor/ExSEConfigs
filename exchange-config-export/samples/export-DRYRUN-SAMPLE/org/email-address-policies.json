@@ -1,0 +1,6 @@
+{
+  "Section": "email-address-policies",
+  "DryRun": true,
+  "Description": "Email Address Policies",
+  "SchemaHint": "Live run populates this file with sanitized EMS objects"
+}
